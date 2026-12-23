@@ -3,7 +3,7 @@
 <br/>
 
 <!-- Tech Collage Banner (Light & Crisp) -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:F8FAFC,50:EFF6FF,100:F0FDF4&height=160&section=header&text=Java%20%E2%80%A2%20Spring%20Boot%20%E2%80%A2%20React%20%E2%80%A2%20MongoDB%20%E2%80%A2%20AWS&fontSize=24&fontColor=0F172A&fontAlignY=52" width="100%" alt="Tech Stack Banner" />
+<img src="./banner.png" width="100%" alt="Tech Stack Banner" />
 
 <br/>
 
